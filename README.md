@@ -38,6 +38,8 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 API 토큰이나 특정 프로젝트 폴더로 가는 alias는 `~/.zshrc.local`에 둡니다. `.zshrc`가 마지막에 이 파일을 읽고, 이 파일은 레포에 올리지 않습니다.
 형식은 [`zsh/.zshrc.local.example`](zsh/.zshrc.local.example)을 보세요.
 
+상태줄 입력을 다른 도구에도 넘겨야 하면(사용량 보고 등) `~/.claude/statusline.local.sh`를 만듭니다. `statusline.sh`가 같은 JSON을 이 파일의 표준 입력으로 넘깁니다.
+
 ## License
 
 MIT

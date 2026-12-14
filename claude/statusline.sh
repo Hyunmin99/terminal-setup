@@ -1,6 +1,8 @@
 #!/bin/sh
 # Claude Code status line: dir | git branch | plan usage (5h/7d) | context %
 INPUT=$(cat)
+# Optional per-machine hook (e.g. usage reporting): receives the same JSON on stdin.
+[ -f "$HOME/.claude/statusline.local.sh" ] && printf '%s' "$INPUT" | /bin/sh "$HOME/.claude/statusline.local.sh" >/dev/null 2>&1
 
 DIR=$(printf '%s' "$INPUT" | jq -r '.workspace.current_dir // .cwd // empty')
 CTX=$(printf '%s' "$INPUT" | jq -r '.context_window.used_percentage // empty')

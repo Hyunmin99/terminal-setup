@@ -1,0 +1,4 @@
+# Copy to ~/.zshrc.local and fill in. This file is never committed.
+
+# export SOME_API_TOKEN=...
+# alias proj='cd ~/Projects/my-app && npm run dev'

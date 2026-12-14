@@ -1,0 +1,5 @@
+brew "starship"
+brew "zoxide"
+brew "jq"
+cask "hyper"
+cask "font-meslo-lg-nerd-font"

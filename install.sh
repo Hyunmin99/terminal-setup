@@ -15,6 +15,7 @@ link() {
 link hyper/.hyper.js                          "$HOME/.hyper.js"
 link hyper/plugins/hyper-done-check            "$HOME/.hyper_plugins/local/hyper-done-check"
 link hyper/plugins/hyper-block-close-maximized "$HOME/.hyper_plugins/local/hyper-block-close-maximized"
+link hyper/plugins/hyper-session-sidebar      "$HOME/.hyper_plugins/local/hyper-session-sidebar"
 link zsh/.zshrc                               "$HOME/.zshrc"
 link git/ignore                               "$HOME/.config/git/ignore"
 link claude/statusline.sh                     "$HOME/.claude/statusline.sh"

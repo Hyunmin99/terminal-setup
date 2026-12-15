@@ -1,2 +1,4 @@
 .DS_Store
 .zshrc.local
+hyper/plugins/*/error.log
+hyper/plugins/*/debug.log

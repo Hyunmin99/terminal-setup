@@ -1,6 +1,12 @@
 #!/bin/sh
 # Claude Code status line: dir | git branch | plan usage (5h/7d) | context %
 INPUT=$(cat)
+# Cache the latest input per session for hyper-session-sidebar (usage and context %).
+SID=$(printf '%s' "$INPUT" | jq -r '.session_id // empty' 2>/dev/null)
+if [ -n "$SID" ]; then
+  CACHE="$HOME/.cache/claude-statusline"
+  mkdir -p "$CACHE" && printf '%s' "$INPUT" > "$CACHE/.$SID.tmp" && mv -f "$CACHE/.$SID.tmp" "$CACHE/$SID.json"
+fi
 # Optional per-machine hook (e.g. usage reporting): receives the same JSON on stdin.
 [ -f "$HOME/.claude/statusline.local.sh" ] && printf '%s' "$INPUT" | /bin/sh "$HOME/.claude/statusline.local.sh" >/dev/null 2>&1
 

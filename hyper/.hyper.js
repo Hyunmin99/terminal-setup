@@ -21,7 +21,7 @@ module.exports = {
         // letter spacing as a relative unit
         letterSpacing: 0.3,
         // terminal cursor background color and opacity (hex, rgb, hsl, hsv, hwb or cmyk)
-        cursorColor: 'rgba(248,28,229,0.8)',
+        cursorColor: 'rgba(204,255,0,0.8)',
         // terminal text color under BLOCK cursor
         cursorAccentColor: '#000',
         // `'BEAM'` for |, `'UNDERLINE'` for _, `'BLOCK'` for █
@@ -34,14 +34,14 @@ module.exports = {
         // opacity is only supported on macOS
         backgroundColor: '#000',
         // terminal selection color
-        selectionColor: 'rgba(248,28,229,0.3)',
+        selectionColor: 'rgba(204,255,0,0.3)',
         // border color (window, tabs)
         borderColor: '#333',
         // custom CSS to embed in the main window
         css: `
             /* 포커스된 pane에만 강조 테두리 */
             .term_fit.term_active {
-                box-shadow: inset 0 0 0 2px rgba(248,28,229,0.7);
+                box-shadow: inset 0 0 0 2px rgba(204,255,0,0.7);
             }
             /* 포커스되지 않은 pane은 흐리게 */
             .term_fit:not(.term_wrapper):not(.term_term):not(.term_active) .term_term {

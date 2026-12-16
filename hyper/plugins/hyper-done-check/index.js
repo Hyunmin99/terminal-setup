@@ -74,13 +74,13 @@ exports.decorateTerm = (Term, {React}) => {
         React.createElement('div', {
           style: {
             width: 96, height: 96, borderRadius: '50%',
-            background: 'rgba(248,28,229,0.85)',
-            boxShadow: '0 0 0 6px rgba(248,28,229,0.25)',
+            background: 'rgba(204,255,0,0.85)',
+            boxShadow: '0 0 0 6px rgba(204,255,0,0.25)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             animation: 'hyperDoneCheckPop 220ms cubic-bezier(0.2, 0.9, 0.3, 1.3)'
           },
           dangerouslySetInnerHTML: {
-            __html: '<svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
+            __html: '<svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
           }
         }),
         React.createElement('style', null,
